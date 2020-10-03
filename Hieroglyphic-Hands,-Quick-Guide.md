@@ -32,5 +32,5 @@ The Text Information table in Archetype can be used to record dates in a way tha
 
 ## Illustrations
 
-JSesh 'idealised' depiction of a sign can be attached to the illustration field of an Allograph record in the admin interface. The illustration will appear on the faceted search page (last column of the Graph result type).
+JSesh 'idealised' depiction of a sign can be attached to the illustration field of an [Allograph record in the admin interface](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/allograph/). The illustration will appear on the faceted search page (last column of the Graph result type).
 
