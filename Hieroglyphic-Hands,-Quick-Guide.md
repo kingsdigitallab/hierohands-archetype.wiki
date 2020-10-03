@@ -56,3 +56,12 @@ TODO: display the thumbnail of the sign group next to each single sign in the se
 TODO: an illustrative picture of the ductus can be attached to any annotation. Double click the annotation on the image viewer then select the last tab ('ductus') to upload the image.
 
 TODO: the illustration is displayed on the Graph search results in a separate column.
+
+## Translation and Transcription of an annotation
+
+On the image annotation page, double click an annotation to open the pop up window. Select the notes tab and type the translation or transcription in the public note field using the following format:
+
+tc_xxxxxx
+tl_yyyyyy
+
+Where xxxxxx is a transcription and yyyyyy a translation. Make sure you have only one item per line and that all spaces are replaced by underscores.
