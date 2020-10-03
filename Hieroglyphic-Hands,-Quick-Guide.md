@@ -43,3 +43,16 @@ There is a single generic Ontograph, Character and Allograph record to represent
 mdc_sAf
 
 Make sure there is no space (only letters, numbers and underscore) and only one value per line in the note field.
+
+The rectangle around any constituent sign within a group must be fully contained within the boundaries of the rectangle of the sign group. This won't be possible in two cases: when the signs of a word is split across consecutive columns or when a sign is 'attached' to the previous or next group. This is a current limitation of the Archetype annotation system.
+
+Sign groups can be filtered on the search page by selecting 'sign group' under the 'character' facet.
+
+TODO: make the code searchable.
+TODO: display the thumbnail of the sign group next to each single sign in the search result.
+
+## Ductus
+
+TODO: an illustrative picture of the ductus can be attached to any annotation. Double click the annotation on the image viewer then select the last tab ('ductus') to upload the image.
+
+TODO: the illustration is displayed on the Graph search results in a separate column.
