@@ -28,7 +28,7 @@ Correspondence between the hierarchy of hieroglyphic concepts and Archetype enti
 
 ## Dates
 
-The Text Information table in Archetype can be used to record dates in a way that can allow searches and filtering on the faceted search page.
+The [Text Information](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/text/) table in Archetype can be used to record dates in a way that can allow searches and filtering on the faceted search page.
 
 ## Illustrations
 
