@@ -38,4 +38,8 @@ JSesh 'idealised' depiction of a sign can be attached to the illustration field 
 
 ## Sign groups
 
-There is a single generic Ontograph, Character and Allograph record to represent any type of sign group. When annotating, it is recommended to draw the Sign Groups **before** its constituent signs. 
+There is a single generic Ontograph, Character and Allograph record to represent any type of sign group. When annotating, it is recommended to draw the Sign Groups **before** its constituent signs. The code from the manuel de codage can be recorded in the public note of the annotation, like this:
+
+mdc_sAf
+
+Make sure there is no space (only letters, numbers and underscore) and only one value per line in the note field.
