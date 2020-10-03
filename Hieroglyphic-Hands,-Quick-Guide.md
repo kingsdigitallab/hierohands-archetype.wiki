@@ -26,6 +26,8 @@ Correspondence between the hierarchy of hieroglyphic concepts and Archetype enti
 | Annotation           | Sign or Sign Group   |
 | Graph                | Sign or Sign Group   |
 
+The Picture attached to an Image record will be a composite of the actual decorum section and the ground floor on which the relevant wall is highlighted. This allows the user to always see the DS in context.
+
 ## Dates
 
 The [Text Information](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/text/) table in Archetype can be used to record dates in a way that can allow searches and filtering on the faceted search page.
