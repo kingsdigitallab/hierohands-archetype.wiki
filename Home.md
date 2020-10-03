@@ -20,5 +20,11 @@ Correspondence between the hierarchy of hieroglyphic concepts and Archetype enti
 | Annotation           | Sign or Sign Group   |
 | Graph                | Sign or Sign Group   |
 
+## Dates
+
 The Text Information table in Archetype can be used to record dates in a way that can allow searches and filtering on the faceted search page.
+
+## Illustrations
+
+JSesh 'idealised' depiction of a sign can be attached to the illustration field of an Allograph record in the admin interface. The illustration will appear on the faceted search page (last column of the Graph result type).
 
