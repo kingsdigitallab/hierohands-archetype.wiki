@@ -1,3 +1,9 @@
+## Bookmarks
+
+* Editorial website: https://hierohands-stg.kdl.kcl.ac.uk/ (don't forget to log in first to see all the content)
+* Editorial backend (also called 'admin interface'): https://hierohands-stg.kdl.kcl.ac.uk/admin/
+* Page to refresh the search index after modifying the content: https://hierohands-stg.kdl.kcl.ac.uk/digipal/search/index/
+
 ## Data schema mapping
 
 Hierarchy of physical locations for hieroglyphs:
