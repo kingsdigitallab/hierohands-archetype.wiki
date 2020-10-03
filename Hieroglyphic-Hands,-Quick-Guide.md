@@ -65,3 +65,6 @@ tc_xxxxxx
 tl_yyyyyy
 
 Where xxxxxx is a transcription and yyyyyy a translation. Make sure you have only one item per line and that all spaces are replaced by underscores.
+
+TODO: make the translation and transcription available to the search page (can either be searched by keyword or presented as a facet).
+
