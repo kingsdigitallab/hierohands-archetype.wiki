@@ -36,3 +36,6 @@ The [Text Information](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/text/)
 
 JSesh 'idealised' depiction of a sign can be attached to the illustration field of an [Allograph record in the admin interface](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/allograph/). The illustration will appear on the [faceted search page](https://hierohands-stg.kdl.kcl.ac.uk/digipal/search/facets/?page=1&result_type=graphs) (last column of the Graph result type).
 
+## Sign groups
+
+There is a single generic Ontograph, Character and Allograph record to represent any type of sign group. When annotating, it is recommended to draw the Sign Groups **before** its constituent signs. 
