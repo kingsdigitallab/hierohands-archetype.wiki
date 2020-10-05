@@ -13,7 +13,7 @@ Hierarchy of physical locations for hieroglyphs:
 | Deir el-Medina | TT359, | F       | 6-7. | II.      | 8;         | 1.     |            | 10   |
 
 
-Correspondence between the hierarchy of hieroglyphic concepts and Archetype entities:
+Suggested correspondence between the hierarchy of hieroglyphic concepts and Archetype entities:
 
 | Archetype            | Hieroglyphs          |
 | -------------------- | -------------------- |
@@ -27,6 +27,8 @@ Correspondence between the hierarchy of hieroglyphic concepts and Archetype enti
 | Graph                | Sign or Sign Group   |
 
 The Picture attached to an Image record will be a composite of the actual decorum section and the ground floor on which the relevant wall is highlighted. This allows the user to always see the DS in context.
+
+5/10/2020: note that the records currently entered in the database don't yet reflect this new mapping. Please try out this new mapping with one or two decorum sections and let KDL know when ready for review.
 
 ## Dates
 
