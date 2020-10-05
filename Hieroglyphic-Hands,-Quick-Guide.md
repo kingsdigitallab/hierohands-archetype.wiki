@@ -34,7 +34,15 @@ The [Text Information](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/text/)
 
 ## Illustrations
 
+### Idealised Graph
+
 JSesh 'idealised' depiction of a sign can be attached to the illustration field of an [Allograph record in the admin interface](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/allograph/). The illustration will appear on the [faceted search page](https://hierohands-stg.kdl.kcl.ac.uk/digipal/search/facets/?page=1&result_type=graphs) (last column of the Graph result type).
+
+### Ductus
+
+An illustrative picture of the ductus can be attached to any (annotation in the admin interface)[https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/annotation/]. Click on the first column of the annotation you'd like to edit then, on the form, use the Ductus Illustration field to upload an image.
+
+TODO: the illustration is displayed on the Graph search results in a separate column.
 
 ## Sign groups
 
@@ -50,12 +58,6 @@ Sign groups can be filtered on the search page by selecting 'sign group' under t
 
 TODO: make the code searchable.
 TODO: display the thumbnail of the sign group next to each single sign in the search result.
-
-## Ductus
-
-TODO: an illustrative picture of the ductus can be attached to any annotation. Double click the annotation on the image viewer then select the last tab ('ductus') to upload the image.
-
-TODO: the illustration is displayed on the Graph search results in a separate column.
 
 ## Translation and Transcription of an annotation
 
