@@ -42,7 +42,7 @@ JSesh 'idealised' depiction of a sign can be attached to the illustration field 
 
 An illustrative picture of the ductus can be attached to any [annotation in the admin interface](https://hierohands-stg.kdl.kcl.ac.uk/admin/digipal/annotation/). Click on the first column of the annotation you'd like to edit then, on the form, use the Ductus Illustration field to upload an image.
 
-The illustration is displayed in one of the last columns of the Graph search results.
+The illustration is displayed in one of the [last columns of the Graph search results](https://hierohands-stg.kdl.kcl.ac.uk/digipal/search/facets/?page=1&result_type=graphs).
 
 ## Sign groups
 
