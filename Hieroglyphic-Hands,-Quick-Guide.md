@@ -48,27 +48,29 @@ The illustration is displayed in one of the [last columns of the Graph search re
 
 ## Sign groups
 
-There is a single generic Ontograph, Character and Allograph record to represent any type of sign group. When annotating, it is recommended to draw the Sign Groups **before** its constituent signs. The code from the manuel de codage can be recorded in the public note of the annotation, like this:
-
-mdc_sAf
-
-Make sure there is no space (only letters, numbers and underscore) and only one value per line in the note field.
+There is a single generic Ontograph, Character and Allograph record to represent any type of sign group. When annotating, it is recommended to draw the Sign Groups **before** its constituent signs. 
 
 The rectangle around any constituent sign within a group must be fully contained within the boundaries of the rectangle of the sign group. This won't be possible in two cases: when the signs of a word is split across consecutive columns or when a sign is 'attached' to the previous or next group. This is a current limitation of the Archetype annotation system.
 
-Sign groups can be filtered on the search page by selecting 'sign group' under the 'character' facet.
+On the search page, when you select the "Graph" result type:
+* the Sign Group column shows the thumbnail of the group each sign belongs to
+* the search results can be filtered by Sign Group by selecting 'sign group' under the 'character' facet on the left hand side.
 
-TODO: make the code searchable.
-TODO: display the thumbnail of the sign group next to each single sign in the search result.
+## Translation, Transliteration and Manuel de Codage
 
-## Translation and Transcription of an annotation
+On the image annotation page, when you double click an annotation, a small descriptive window pops up. The last tab is called "notes" and contains two text inputs: display note and internal note.
 
-On the image annotation page, double click an annotation to open the pop up window. Select the notes tab and type the translation or transcription in the public note field using the following format:
+The public note can be used to record the translation (tla), transliteration (tli) and manuel de codage (mdc). For instance sAF would be recorded like this:
 
-tc_xxxxxx
-tl_yyyyyy
+mdc: saF
 
-Where xxxxxx is a transcription and yyyyyy a translation. Make sure you have only one item per line and that all spaces are replaced by underscores.
+Make sure that:
+* the tla, tli or mdc appears right at the begginning of a new line and is followed by a colon;
+* the value follows the colon and there is nothing else after it on that line;
+* you always save the modification after a change by clicking the little green tick icon in the top left corner of the popup;
 
-TODO: make the translation and transcription available to the search page (can either be searched by keyword or presented as a facet).
+Most characters are allowed in the value, including space and punctuation marks.
+
+Those three values will appear under separate columns on the Graph search results page.
+You can also search for the value directly. E.g. type saF in the search box on the search page.
 
