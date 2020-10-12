@@ -60,14 +60,14 @@ On the search page, when you select the "Graph" result type:
 
 On the image annotation page, when you double click an annotation, a small descriptive window pops up. The last tab is called "notes" and contains two text inputs: display note and internal note.
 
-The public note can be used to record the translation (tla), transliteration (tli) and manuel de codage (mdc). For instance sAF would be recorded like this:
+The public note can be used to record the translation (`tla`), transliteration (`tli`) and manuel de codage (`mdc`). For instance sAF would be recorded like this:
 
-mdc: saF
+`mdc: saF`
 
 Make sure that:
-* the tla, tli or mdc appears right at the begginning of a new line and is followed by a colon;
+* `tla`, `tli` or `mdc` appears right at the begginning of a new line and is followed by a colon;
 * the value follows the colon and there is nothing else after it on that line;
-* you always save the modification after a change by clicking the little green tick icon in the top left corner of the popup;
+* you always save your latest change by clicking the little green tick icon in the top left corner of the popup;
 
 Most characters are allowed in the value, including space and punctuation marks.
 
